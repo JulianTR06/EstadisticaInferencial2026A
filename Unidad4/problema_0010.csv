@@ -1,1 +1,10 @@
-
+Inspector,Escala,Proveedor,Peso
+I,1,A,16
+I,2,B,10
+I,3,C,11
+II,1,B,15
+II,2,C,9
+II,3,A,14
+III,1,C,13
+III,2,A,11
+III,3,B,13
